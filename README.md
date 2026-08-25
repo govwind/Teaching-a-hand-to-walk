@@ -15,4 +15,4 @@ The two most widely used simulators for RL-based robotics are Nvidia Isaac Sim a
 
 ### Initial Attempts
 #### First training run
-<img width="800" height="800" alt="pentapod_parallel" src="[https://github.com/user-attachments/assets/0422c553-2d44-4a8a-a36c-2a9bc764a54f](https://raw.githubusercontent.com/govwind/Teaching-a-hand-to-walk/main/first_run.gif)" />
+<img width="800" height="800" alt="pentapod_parallel" src="https://raw.githubusercontent.com/govwind/Teaching-a-hand-to-walk/main/first_run.gif" />
